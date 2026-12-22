@@ -1,0 +1,43 @@
+.button{
+
+    border: none;
+    padding-inline: 1.5rem;
+    padding-block: 0.75rem;
+    border-radius: 0.5rem;
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+
+    &.primary-button{
+        background-color: #1d4ed8;
+        color: white;
+
+        &:hover{
+            background-color: #1a3fae;
+        }
+    }
+
+    &:disabled{
+        opacity: 0.65;
+        cursor: progress;
+    }
+}
+
+.logout-btn{
+    border: none;
+    background: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    color: #586579;
+    font: inherit;
+    font-size: 0.9375rem;
+    cursor: pointer;
+
+    &:hover{
+        color: #152033;
+        background-color: #e6eaf2;
+    }
+}
